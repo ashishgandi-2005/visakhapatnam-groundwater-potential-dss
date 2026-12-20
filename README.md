@@ -4,7 +4,7 @@
 
 An interactive **Google Earth Engine (GEE) Web App** tracking 25 years of dynamic groundwater recharge potential across Visakhapatnam, Andhra Pradesh at 30 m resolution.
 
-**Live Web App:** https://tidy-fort-494905-s0.projects.earthengine.app/view/vizag-groundwater-25yr
+**Live Web App:** https://tidy-fort-494905-s0.projects.earthengine.app/view/vizag-gw-25yrs
 
 ## Key Features
 - **Synced Swipe Comparison:** Compare any two years between `2001` and `2026` side by side.
