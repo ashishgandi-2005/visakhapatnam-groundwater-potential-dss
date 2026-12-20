@@ -33,5 +33,7 @@ An interactive **Google Earth Engine (GEE) Web App** tracking 25 years of dynami
 This model estimates **surface recharge potential**, not direct borewell depth. Future iterations will validate the zones against **CGWB observation well records** and integrate GSI lithology/lineament density layers.
 ## App Screenshots
 [Screenshot%202026-12-20%20212350.png]
+
 [Screenshot%202026-12-20%20212554.png]
+
 [Screenshot%202026-12-20%20212748.png]
